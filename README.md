@@ -1,16 +1,23 @@
 ## Hi there 👋
 
-<!--
-**Agrotom2025/Agrotom2025** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Meu nome é Thomas Schrijnemaekers e antes que me perguntem, meu sobrenome tem origem holandesa, atualmente tenho 31 anos e comecei minha carreira de programados Front End em Abril, estou muito empolgado em fazer parte desse mundo de criações de projetos, pois os limites são a imaginação humana. Criei alguns projetos com as ferramentas:
+<br>
+<br>
+- HTML
+- CSS
+<br>
+<br>
+<br>
+### Connect with me:
 
-Here are some ideas to get you started:
+<a href="https://www.linkedin.com/in/thomas-schrijnemaekers/</a> :link:
+<br>
+<br>
+### Languages and Tools :
+<br>
+<img src="https://img.shields.io/badge/HTML-239120?style=for-the-badge&logo=html5&logoColor=white" alt="HTML-logo">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"  alt="Java-logo">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Thomas GitHub stats](https://github-readme-stats.vercel.app/api?username=Agrotom2025)](https://github.com/anuraghazra/github-readme-stats)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Agrotom2025)](https://github.com/anuraghazra/github-readme-stats)
