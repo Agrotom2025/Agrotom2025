@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Meu nome é Thomas Schrijnemaekers e antes que me perguntem, meu sobrenome tem origem holandesa, atualmente tenho 31 anos e comecei minha carreira de programados Front End em Abril, estou muito empolgado em fazer parte desse mundo de criações de projetos, pois os limites são a imaginação humana. Criei alguns projetos com as ferramentas:
+Meu nome é Thomas Schrijnemaekers e antes que me perguntem, meu sobrenome tem origem holandesa, atualmente tenho 31 anos e comecei minha carreira de programador Front End em Abril, estou muito empolgado em fazer parte desse mundo de criações de projetos, pois os limites são a imaginação humana. Criei alguns projetos com as ferramentas:
 <br>
 <br>
 - HTML
